@@ -12,6 +12,8 @@ const targetDir = join(repoRoot, "plugins/fastestrank/skills");
 const lockFilePath = join(repoRoot, "skills-lock.json");
 
 export const SKILLS = [
+  "ai-prompt-research",
+  "ai-visibility-audit",
   "competitive-landscape",
   "competitor-analysis",
   "keyword-clustering",

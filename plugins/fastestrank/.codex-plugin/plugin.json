@@ -28,7 +28,7 @@
   "interface": {
     "displayName": "FastestRank",
     "shortDescription": "FastestRank gives your AI agent live SEO data, keyword research, competitor analysis, backlinks, and site audits.",
-    "longDescription": "FastestRank provides SEO intelligence for AI agents. With live DataForSEO integration, Search Console access, and 10 guided Agent Skills, your agent delivers grounded recommendations instead of generic advice.",
+    "longDescription": "FastestRank provides SEO intelligence for AI agents. With live DataForSEO integration, Search Console access, and 12 guided Agent Skills, your agent delivers grounded recommendations instead of generic advice.",
     "developerName": "FastestRank",
     "category": "Productivity",
     "capabilities": ["Interactive"],

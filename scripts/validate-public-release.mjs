@@ -8,6 +8,8 @@ export const EXPECTED_REPO_URL = "https://github.com/fastestrank/fastestrank/";
 export const EXPECTED_MCP_URL = "https://app.fastestrank.com/mcp/";
 export const EXPECTED_HOMEPAGE_URL = "https://www.fastestrank.com/";
 export const EXPECTED_SKILLS = [
+  "ai-prompt-research",
+  "ai-visibility-audit",
   "competitive-landscape",
   "competitor-analysis",
   "keyword-clustering",
@@ -166,8 +168,8 @@ export function validatePublicRelease({ repoRoot, expectedLicense = "MIT" }) {
       .map((d) => d.name)
       .sort();
 
-    if (foundSkills.length !== 10) {
-      err(`${skillsRoot}: expected 10 skills, found ${foundSkills.length}`);
+    if (foundSkills.length !== 12) {
+      err(`${skillsRoot}: expected 12 skills, found ${foundSkills.length}`);
     }
     for (const expSkill of EXPECTED_SKILLS) {
       if (!foundSkills.includes(expSkill)) {
