@@ -5,9 +5,12 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-15
+
 ### Changed
 - Consolidated SEO skills into 5 power skills (`ai-prompt-research`, `ai-visibility-audit`, `link-prospecting`, `seo-audit`, `seo-keywords-competitors`).
 - Expanded `seo-audit` with cannibalization resolution (`scripts/resolve-cannibalization.mjs`), local SEO, and HTML reporting references.
+- Rewrote [README.md](./README.md) for SEO discoverability, covering 7 MCP capability pillars, all 5 Agent Skills, `frnk_` API key setup, and example prompts.
 
 ### Added
 - Automated repository and skill parity checks in CI.

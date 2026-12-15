@@ -107,7 +107,7 @@ if (!existsSync(lockFilePath)) {
   if (updateLock) {
     const lockData = {
       schemaVersion: "1.0.0",
-      releaseVersion: "1.0.0",
+      releaseVersion: "1.1.0",
       repository: "https://github.com/fastestrank/fastestrank/",
       skills: SKILLS,
       files: computedHashes,
@@ -123,7 +123,7 @@ if (!existsSync(lockFilePath)) {
     if (lockData.schemaVersion !== "1.0.0") {
       errors.push(`Invalid schemaVersion in skills-lock.json: ${lockData.schemaVersion}`);
     }
-    if (lockData.releaseVersion !== "1.0.0") {
+    if (lockData.releaseVersion !== "1.1.0") {
       errors.push(`Invalid releaseVersion in skills-lock.json: ${lockData.releaseVersion}`);
     }
     if (JSON.stringify(lockData.skills?.sort()) !== JSON.stringify(SKILLS)) {
