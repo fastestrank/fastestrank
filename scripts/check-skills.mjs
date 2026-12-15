@@ -14,16 +14,9 @@ const lockFilePath = join(repoRoot, "skills-lock.json");
 export const SKILLS = [
   "ai-prompt-research",
   "ai-visibility-audit",
-  "competitive-landscape",
-  "competitor-analysis",
-  "keyword-clustering",
-  "keyword-research",
   "link-prospecting",
-  "local-seo",
   "seo-audit",
-  "seo-coach",
-  "seo-project-setup",
-  "seo-report",
+  "seo-keywords-competitors",
 ].sort();
 
 function sha256(buffer) {
@@ -41,7 +34,7 @@ function getFilesRecursively(dir, prefix = "") {
 
 const errors = [];
 
-// 1. Verify exactly the 10 expected canonical skills exist in sourceDir
+// 1. Verify exactly the expected canonical skills exist in sourceDir
 const actualSourceSkills = readdirSync(sourceDir, { withFileTypes: true })
   .filter((e) => e.isDirectory())
   .map((e) => e.name)
@@ -134,7 +127,7 @@ if (!existsSync(lockFilePath)) {
       errors.push(`Invalid releaseVersion in skills-lock.json: ${lockData.releaseVersion}`);
     }
     if (JSON.stringify(lockData.skills?.sort()) !== JSON.stringify(SKILLS)) {
-      errors.push(`skills-lock.json skills array does not match expected 10 skills.`);
+      errors.push(`skills-lock.json skills array does not match expected skills.`);
     }
 
     // Check lock file hashes against computed

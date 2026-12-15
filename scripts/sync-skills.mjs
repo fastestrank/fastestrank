@@ -12,16 +12,9 @@ const targetDir = join(repoRoot, "plugins/fastestrank/skills");
 export const SKILLS = [
   "ai-prompt-research",
   "ai-visibility-audit",
-  "competitive-landscape",
-  "competitor-analysis",
-  "keyword-clustering",
-  "keyword-research",
   "link-prospecting",
-  "local-seo",
   "seo-audit",
-  "seo-coach",
-  "seo-project-setup",
-  "seo-report",
+  "seo-keywords-competitors",
 ];
 
 // Verify source directory exists

@@ -5,29 +5,21 @@
   "skills": [
     "ai-prompt-research",
     "ai-visibility-audit",
-    "competitive-landscape",
-    "competitor-analysis",
-    "keyword-clustering",
-    "keyword-research",
     "link-prospecting",
-    "local-seo",
     "seo-audit",
-    "seo-coach",
-    "seo-project-setup",
-    "seo-report"
+    "seo-keywords-competitors"
   ],
   "files": {
     "ai-prompt-research/SKILL.md": "748c0ac89d45d3ef0747d040d9d9dd090465cb38850cc01b2140293b4e5909f4",
     "ai-visibility-audit/SKILL.md": "9632ad7c05600035ecc9a48044570ec73cf81c61be97664f960d5d119f843a5f",
-    "competitive-landscape/SKILL.md": "b9e20a004374dc5ff0f3265333c28e796e2a98e01e2637a5435b975682b9fb1f",
-    "competitor-analysis/SKILL.md": "7f30dc14792369afa46d6de81c0f3a6b975fb3d075c5b9009555198844af5248",
-    "keyword-clustering/SKILL.md": "820a8697c9cb1fe48a934f5b27e2e9035aa857bcdc3d69bc1d86d8260efc7a72",
-    "keyword-research/SKILL.md": "72712c79538f01ff1866d6de444f99e111104f2614b590dea34c70486e0dbb77",
     "link-prospecting/SKILL.md": "8da5942fc483e9f5c816629f5defc5ecb24239ea533800151db67b77c0311c81",
-    "local-seo/SKILL.md": "6ae92f4963ad8ae1337a2801fc928506aedfbfabf46e77512c6e7a9348279ecb",
-    "seo-audit/SKILL.md": "1f06cf8491a370d5d708fcc056a8a9173eacabb174b2e9bec614f7a04c296d88",
-    "seo-coach/SKILL.md": "dd58a4104ab4a42f79adc681e02a0eee129152a0e2276de6e3dcf43f569a703b",
-    "seo-project-setup/SKILL.md": "c5b2dd9ab2afc61c4805e5be25a36eec9e720d196906b7e7c0b3e745afea08f3",
-    "seo-report/SKILL.md": "15560157d9fc0bfef4ee2d385c35f825d1c5810996b0d86b54ab6011080dfefd"
+    "seo-audit/SKILL.md": "d2134ac92a61eb8d0bf263904484f9c0896552c06fa1fd6e00e52c77895e821a",
+    "seo-audit/references/cannibalization.md": "1db51cc980c354b603d7f93ef3e964aee9506f4cfde5cfffcc80597b2caa3043",
+    "seo-audit/references/local_seo.md": "ca7944c3b38ed9397533bdf077480f7e8d2931827f1f91c48be22e8717a7a9f4",
+    "seo-audit/references/reporting.md": "e0a523cd9b47467dc045c0bb02ba139a450f1e4cc79fcd83c38288748cfa9481",
+    "seo-audit/scripts/resolve-cannibalization.mjs": "303d934040dfeb2d291702d004a9baf34887d1697c2d0da1bd75af9f4f9f99f9",
+    "seo-keywords-competitors/SKILL.md": "8514e16c9561f380a033bd1dd30f424626974d1896c2964e390ed276f8e4185c",
+    "seo-keywords-competitors/references/clustering.md": "8f3c44148acf461fc79946c7496a8427d2f1383045316caf1077ce07a7e6fdb3",
+    "seo-keywords-competitors/references/competitor_analysis.md": "d748d39c2e143dbe94d6ebeb9e0dfc57e4432743ff6de4c7dbf4a4d211833e1a"
   }
 }

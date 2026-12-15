@@ -5,10 +5,15 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+- Consolidated SEO skills into 5 power skills (`ai-prompt-research`, `ai-visibility-audit`, `link-prospecting`, `seo-audit`, `seo-keywords-competitors`).
+- Expanded `seo-audit` with cannibalization resolution (`scripts/resolve-cannibalization.mjs`), local SEO, and HTML reporting references.
+
 ### Added
 - Automated repository and skill parity checks in CI.
 
 ### Removed
+- Consolidated `competitive-landscape`, `competitor-analysis`, `keyword-clustering`, `keyword-research`, `local-seo`, `seo-coach`, `seo-project-setup`, and `seo-report` into `seo-keywords-competitors` and `seo-audit`.
 - Removed legacy `docs/migration.md` guide.
 
 ## [1.0.0] - 2026-09-21

@@ -10,16 +10,9 @@ export const EXPECTED_HOMEPAGE_URL = "https://www.fastestrank.com/";
 export const EXPECTED_SKILLS = [
   "ai-prompt-research",
   "ai-visibility-audit",
-  "competitive-landscape",
-  "competitor-analysis",
-  "keyword-clustering",
-  "keyword-research",
   "link-prospecting",
-  "local-seo",
   "seo-audit",
-  "seo-coach",
-  "seo-project-setup",
-  "seo-report",
+  "seo-keywords-competitors",
 ].sort();
 
 const BANNED_TERMS = [
@@ -156,7 +149,7 @@ export function validatePublicRelease({ repoRoot, expectedLicense = "MIT" }) {
     }
   }
 
-  // 4. Ten skills directories verification
+  // 4. Skills directories verification
   for (const skillsRoot of [".agents/skills", "plugins/fastestrank/skills"]) {
     const fullSkillsDir = join(repoRoot, skillsRoot);
     if (!existsSync(fullSkillsDir)) {
@@ -168,8 +161,8 @@ export function validatePublicRelease({ repoRoot, expectedLicense = "MIT" }) {
       .map((d) => d.name)
       .sort();
 
-    if (foundSkills.length !== 12) {
-      err(`${skillsRoot}: expected 12 skills, found ${foundSkills.length}`);
+    if (foundSkills.length !== EXPECTED_SKILLS.length) {
+      err(`${skillsRoot}: expected ${EXPECTED_SKILLS.length} skills, found ${foundSkills.length}`);
     }
     for (const expSkill of EXPECTED_SKILLS) {
       if (!foundSkills.includes(expSkill)) {
