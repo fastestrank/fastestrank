@@ -156,7 +156,7 @@ npm test
 ## Links, Security & Licences
 
 - Website: [https://www.fastestrank.com/](https://www.fastestrank.com/)
-- Documentation: [https://www.fastestrank.com/docs/mcp](https://www.fastestrank.com/docs/mcp)
+- Documentation: [https://www.fastestrank.com/docs/mcp/](https://www.fastestrank.com/docs/mcp/)
 - Dashboard: [https://app.fastestrank.com](https://app.fastestrank.com)
 - Security reporting: [SECURITY.md](./SECURITY.md)
 - Trademark & brand usage policy: [TRADEMARKS.md](./TRADEMARKS.md)
