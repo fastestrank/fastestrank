@@ -7,7 +7,7 @@
     {
       "name": "fastestrank",
       "displayName": "FastestRank",
-      "description": "Hosted SEO MCP server and 5 canonical Agent Skills for SEO research, AI visibility, audits, and reporting.",
+      "description": "Hosted SEO MCP server and canonical Agent Skills for technical audits, keywords, backlinks, Google Search Console, GA4, Local SEO, AI visibility, and reporting.",
       "version": "1.1.0",
       "source": {
         "type": "github",

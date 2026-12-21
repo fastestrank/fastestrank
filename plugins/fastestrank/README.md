@@ -4,8 +4,8 @@ FastestRank provides SEO intelligence and live data for AI agents.
 
 ## What's Included
 
-- **Hosted MCP Integration**: Connects to `https://app.fastestrank.com/mcp/` for live SEO queries, keyword metrics, backlinks, rank tracking, and site audits.
-- **5 SEO Agent Skills**:
+- **Hosted MCP Integration**: Connects to `https://app.fastestrank.com/mcp/` for live SEO queries, keyword metrics, backlinks, rank tracking, site audits, Google Search Console, GA4, Local SEO, and AI visibility (GEO/AEO).
+- **SEO Agent Skills**:
   - `ai-prompt-research`: Find questions people ask AI about a market and which sites get cited.
   - `ai-visibility-audit`: Audit how a brand shows up in AI answers and what to fix first.
   - `link-prospecting`: Find backlink prospects from SERP and link signals.

@@ -1,7 +1,7 @@
 {
   "name": "fastestrank",
   "version": "1.1.0",
-  "description": "FastestRank gives your AI agent live SEO data, keyword research, competitor analysis, backlinks, and site audits via hosted MCP.",
+  "description": "FastestRank gives your AI agent live SEO data, keyword research, competitor analysis, backlinks, site audits, Google Search Console, GA4, Local SEO, and AI visibility via hosted MCP.",
   "author": {
     "name": "FastestRank",
     "url": "https://www.fastestrank.com/"
@@ -16,8 +16,10 @@
     "site-audit",
     "backlinks",
     "search-console",
+    "ga4",
     "rank-tracking",
-    "local-seo"
+    "local-seo",
+    "ai-visibility"
   ],
   "skills": "./skills/",
   "mcpServers": {
@@ -27,8 +29,8 @@
   },
   "interface": {
     "displayName": "FastestRank",
-    "shortDescription": "FastestRank gives your AI agent live SEO data, keyword research, competitor analysis, backlinks, and site audits.",
-    "longDescription": "FastestRank provides SEO intelligence for AI agents. With live DataForSEO integration, Search Console access, and 12 guided Agent Skills, your agent delivers grounded recommendations instead of generic advice.",
+    "shortDescription": "FastestRank gives your AI agent live SEO data, keyword research, competitor analysis, backlinks, site audits, GA4, Local SEO, and AI visibility.",
+    "longDescription": "FastestRank provides SEO intelligence for AI agents. With live search data, Google Search Console and GA4 access, Local SEO, AI visibility checks, and guided Agent Skills, your agent delivers grounded recommendations instead of generic advice.",
     "developerName": "FastestRank",
     "category": "Productivity",
     "capabilities": ["Interactive"],
